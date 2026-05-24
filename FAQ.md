@@ -21,7 +21,7 @@ A: Your device running Homebridge must encode the stream into a format that iOS 
 
 Q: I'm getting a 4XX/5XX error code. What should I do?
 
-A: Check the [Error Codes page](https://github.com/Brandawg93/homebridge-nest-cam/wiki/Error-Codes) to see how to resolve various error codes.
+A: Check the [Error Codes page](https://github.com/vhvhxksc4t-sudo/homebridge-nest-cam-updated/wiki/Error-Codes) to see how to resolve various error codes.
 
 Q: Why are my notifications 10 seconds behind?
 

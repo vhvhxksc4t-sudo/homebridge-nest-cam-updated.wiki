@@ -30,6 +30,7 @@ Cancel out of the initial authentication screen:
 LoginUI
 
 Manually copy and paste this object template into your config.json, inside the platforms array:
+`
 {
     "nest_token": "TOKEN_GOES_HERE",
     "options": {
@@ -57,6 +58,8 @@ Manually copy and paste this object template into your config.json, inside the p
     },
     "platform": "Nest-cam"
 }
+`
+
 Log into https://home.nest.com/ and get to the main home screen
 Once authenticated, change the URL and navigate to https://home.nest.com/session
 Grab the value associated with the access_token key:
